@@ -1,0 +1,35 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# OS junk
+.DS_Store
+
+# Visual Studio / JetBrains Rider
+.vs/
+.idea/
+*.user
+*.csproj
+*.sln
+*.pidb
+*.userprefs
+
+# Package cache
+Packages/com.unity.package-manager.cache/
+
+# Ignore large auto-generated meta data
+sysinfo.txt
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.exe
+*.pdb
